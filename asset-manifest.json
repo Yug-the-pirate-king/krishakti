@@ -1,4 +1,6 @@
 {
+  "$comment": "Asset manifest for the krishakti application. Generated at build time and consumed by the app shell/service worker to map logical asset names to their public URLs.",
+  "$comment_files": "Maps logical asset names to public URLs under the /krishakti base path. Includes the entry bundles, the HTML shell, a lazy-loaded code-split chunk, and the corresponding source maps.",
   "files": {
     "main.css": "/krishakti/static/css/main.73ae5a06.css",
     "main.js": "/krishakti/static/js/main.4731c587.js",
@@ -8,6 +10,7 @@
     "main.4731c587.js.map": "/krishakti/static/js/main.4731c587.js.map",
     "453.1a0cebb9.chunk.js.map": "/krishakti/static/js/453.1a0cebb9.chunk.js.map"
   },
+  "$comment_entrypoints": "Entrypoints are the CSS and JS bundles required to boot the app. CSS is listed before JS so styles are present before the application mounts. Paths are relative to the app base URL, which keeps the manifest correct when the app is served under a subpath such as /krishakti.",
   "entrypoints": [
     "static/css/main.73ae5a06.css",
     "static/js/main.4731c587.js"
