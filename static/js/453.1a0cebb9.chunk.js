@@ -1,2 +1,303 @@
-"use strict";(self.webpackChunkkrishakti=self.webpackChunkkrishakti||[]).push([[453],{6453:(e,t,n)=>{n.r(t),n.d(t,{getCLS:()=>y,getFCP:()=>h,getFID:()=>F,getLCP:()=>P,getTTFB:()=>D});var i,r,a,o,u=function(e,t){return{name:e,value:void 0===t?-1:t,delta:0,entries:[],id:"v2-".concat(Date.now(),"-").concat(Math.floor(8999999999999*Math.random())+1e12)}},c=function(e,t){try{if(PerformanceObserver.supportedEntryTypes.includes(e)){if("first-input"===e&&!("PerformanceEventTiming"in self))return;var n=new PerformanceObserver(function(e){return e.getEntries().map(t)});return n.observe({type:e,buffered:!0}),n}}catch(e){}},s=function(e,t){var n=function n(i){"pagehide"!==i.type&&"hidden"!==document.visibilityState||(e(i),t&&(removeEventListener("visibilitychange",n,!0),removeEventListener("pagehide",n,!0)))};addEventListener("visibilitychange",n,!0),addEventListener("pagehide",n,!0)},f=function(e){addEventListener("pageshow",function(t){t.persisted&&e(t)},!0)},m=function(e,t,n){var i;return function(r){t.value>=0&&(r||n)&&(t.delta=t.value-(i||0),(t.delta||void 0===i)&&(i=t.value,e(t)))}},v=-1,p=function(){return"hidden"===document.visibilityState?0:1/0},d=function(){s(function(e){var t=e.timeStamp;v=t},!0)},l=function(){return v<0&&(v=p(),d(),f(function(){setTimeout(function(){v=p(),d()},0)})),{get firstHiddenTime(){return v}}},h=function(e,t){var n,i=l(),r=u("FCP"),a=function(e){"first-contentful-paint"===e.name&&(s&&s.disconnect(),e.startTime<i.firstHiddenTime&&(r.value=e.startTime,r.entries.push(e),n(!0)))},o=window.performance&&performance.getEntriesByName&&performance.getEntriesByName("first-contentful-paint")[0],s=o?null:c("paint",a);(o||s)&&(n=m(e,r,t),o&&a(o),f(function(i){r=u("FCP"),n=m(e,r,t),requestAnimationFrame(function(){requestAnimationFrame(function(){r.value=performance.now()-i.timeStamp,n(!0)})})}))},g=!1,T=-1,y=function(e,t){g||(h(function(e){T=e.value}),g=!0);var n,i=function(t){T>-1&&e(t)},r=u("CLS",0),a=0,o=[],v=function(e){if(!e.hadRecentInput){var t=o[0],i=o[o.length-1];a&&e.startTime-i.startTime<1e3&&e.startTime-t.startTime<5e3?(a+=e.value,o.push(e)):(a=e.value,o=[e]),a>r.value&&(r.value=a,r.entries=o,n())}},p=c("layout-shift",v);p&&(n=m(i,r,t),s(function(){p.takeRecords().map(v),n(!0)}),f(function(){a=0,T=-1,r=u("CLS",0),n=m(i,r,t)}))},E={passive:!0,capture:!0},w=new Date,L=function(e,t){i||(i=t,r=e,a=new Date,b(removeEventListener),S())},S=function(){if(r>=0&&r<a-w){var e={entryType:"first-input",name:i.type,target:i.target,cancelable:i.cancelable,startTime:i.timeStamp,processingStart:i.timeStamp+r};o.forEach(function(t){t(e)}),o=[]}},k=function(e){if(e.cancelable){var t=(e.timeStamp>1e12?new Date:performance.now())-e.timeStamp;"pointerdown"==e.type?function(e,t){var n=function(){L(e,t),r()},i=function(){r()},r=function(){removeEventListener("pointerup",n,E),removeEventListener("pointercancel",i,E)};addEventListener("pointerup",n,E),addEventListener("pointercancel",i,E)}(t,e):L(t,e)}},b=function(e){["mousedown","keydown","touchstart","pointerdown"].forEach(function(t){return e(t,k,E)})},F=function(e,t){var n,a=l(),v=u("FID"),p=function(e){e.startTime<a.firstHiddenTime&&(v.value=e.processingStart-e.startTime,v.entries.push(e),n(!0))},d=c("first-input",p);n=m(e,v,t),d&&s(function(){d.takeRecords().map(p),d.disconnect()},!0),d&&f(function(){var a;v=u("FID"),n=m(e,v,t),o=[],r=-1,i=null,b(addEventListener),a=p,o.push(a),S()})},C={},P=function(e,t){var n,i=l(),r=u("LCP"),a=function(e){var t=e.startTime;t<i.firstHiddenTime&&(r.value=t,r.entries.push(e),n())},o=c("largest-contentful-paint",a);if(o){n=m(e,r,t);var v=function(){C[r.id]||(o.takeRecords().map(a),o.disconnect(),C[r.id]=!0,n(!0))};["keydown","click"].forEach(function(e){addEventListener(e,v,{once:!0,capture:!0})}),s(v,!0),f(function(i){r=u("LCP"),n=m(e,r,t),requestAnimationFrame(function(){requestAnimationFrame(function(){r.value=performance.now()-i.timeStamp,C[r.id]=!0,n(!0)})})})}},D=function(e){var t,n=u("TTFB");t=function(){try{var t=performance.getEntriesByType("navigation")[0]||function(){var e=performance.timing,t={entryType:"navigation",startTime:0};for(var n in e)"navigationStart"!==n&&"toJSON"!==n&&(t[n]=Math.max(e[n]-e.navigationStart,0));return t}();if(n.value=n.delta=t.responseStart,n.value<0||n.value>performance.now())return;n.entries=[t],e(n)}catch(e){}},"complete"===document.readyState?setTimeout(t,0):addEventListener("load",function(){return setTimeout(t,0)})}}}]);
-//# sourceMappingURL=453.1a0cebb9.chunk.js.map
+"use strict";(self.webpackChunkkrishakti=self.webpackChunkkrishakti||[]).push([[453],{6453:(e,t,n)=>{n.r(t),n.d(t,{getCLS:()=>getCLS,getFCP:()=>getFCP,getFID:()=>getFID,getLCP:()=>getLCP,getTTFB:()=>getTTFB});
+
+const createMetric = (name, value) => ({
+  name,
+  value: value === undefined ? -1 : value,
+  delta: 0,
+  entries: [],
+  id: `v2-${Date.now()}-${Math.floor(8999999999999 * Math.random()) + 1e12}`
+});
+
+const observe = (type, callback) => {
+  try {
+    if (PerformanceObserver.supportedEntryTypes.includes(type)) {
+      if (type === 'first-input' && !('PerformanceEventTiming' in self)) return;
+      const observer = new PerformanceObserver((list) => list.getEntries().map(callback));
+      observer.observe({ type, buffered: true });
+      return observer;
+    }
+  } catch (e) {}
+};
+
+const onHidden = (callback, removeOnce) => {
+  const handler = (event) => {
+    if (event.type !== 'pagehide' && document.visibilityState !== 'hidden') return;
+    callback(event);
+    if (removeOnce) {
+      removeEventListener('visibilitychange', handler, true);
+      removeEventListener('pagehide', handler, true);
+    }
+  };
+  addEventListener('visibilitychange', handler, true);
+  addEventListener('pagehide', handler, true);
+};
+
+const onBFCacheRestore = (callback) => {
+  addEventListener('pageshow', (event) => {
+    if (event.persisted) callback(event);
+  }, true);
+};
+
+const bindReporter = (callback, metric, reportAllChanges) => {
+  let prevValue;
+  return (force) => {
+    if (metric.value < 0) return;
+    if (force || reportAllChanges) {
+      metric.delta = metric.value - (prevValue || 0);
+      if (metric.delta || prevValue === undefined) {
+        prevValue = metric.value;
+        callback(metric);
+      }
+    }
+  };
+};
+
+const doubleRaf = (callback) => {
+  requestAnimationFrame(() => requestAnimationFrame(callback));
+};
+
+const whenReady = (callback) => {
+  if (document.readyState === 'complete') {
+    setTimeout(callback, 0);
+  } else {
+    addEventListener('load', () => setTimeout(callback, 0));
+  }
+};
+
+let firstHiddenTime = -1;
+
+const getFirstHiddenTime = () => {
+  if (firstHiddenTime < 0) {
+    firstHiddenTime = document.visibilityState === 'hidden' ? 0 : Infinity;
+    onHidden((event) => { firstHiddenTime = event.timeStamp; }, true);
+    onBFCacheRestore(() => {
+      setTimeout(() => {
+        firstHiddenTime = document.visibilityState === 'hidden' ? 0 : Infinity;
+        onHidden((event) => { firstHiddenTime = event.timeStamp; }, true);
+      }, 0);
+    });
+  }
+  return firstHiddenTime;
+};
+
+let clsInitialized = false;
+let lastFcpValue = -1;
+const reportedLcpIds = {};
+const initTime = new Date();
+let pendingFidEvent = null;
+let pendingFidDelay = -1;
+let pendingFidEventTime = null;
+const fidListeners = [];
+const passiveCaptureOptions = { passive: true, capture: true };
+
+const reportPendingFID = () => {
+  if (pendingFidDelay >= 0 && pendingFidDelay < pendingFidEventTime - initTime) {
+    const entry = {
+      entryType: 'first-input',
+      name: pendingFidEvent.type,
+      target: pendingFidEvent.target,
+      cancelable: pendingFidEvent.cancelable,
+      startTime: pendingFidEvent.timeStamp,
+      processingStart: pendingFidEvent.timeStamp + pendingFidDelay
+    };
+    fidListeners.forEach((listener) => listener(entry));
+    fidListeners.length = 0;
+  }
+};
+
+const toggleFirstInputPolyfillListeners = (toggle) => {
+  ['mousedown', 'keydown', 'touchstart', 'pointerdown'].forEach((type) => {
+    toggle(type, handleInputEvent, passiveCaptureOptions);
+  });
+};
+
+const recordFirstInputDelay = (delay, event) => {
+  pendingFidEvent = event;
+  pendingFidDelay = delay;
+  pendingFidEventTime = new Date();
+  toggleFirstInputPolyfillListeners(removeEventListener);
+  reportPendingFID();
+};
+
+const handleInputEvent = (event) => {
+  if (!event.cancelable) return;
+  const delay = (event.timeStamp > 1e12 ? new Date() : performance.now()) - event.timeStamp;
+  if (event.type === 'pointerdown') {
+    const onPointerUp = () => {
+      recordFirstInputDelay(delay, event);
+      cleanup();
+    };
+    const onPointerCancel = () => {
+      cleanup();
+    };
+    const cleanup = () => {
+      removeEventListener('pointerup', onPointerUp, passiveCaptureOptions);
+      removeEventListener('pointercancel', onPointerCancel, passiveCaptureOptions);
+    };
+    addEventListener('pointerup', onPointerUp, passiveCaptureOptions);
+    addEventListener('pointercancel', onPointerCancel, passiveCaptureOptions);
+  } else {
+    recordFirstInputDelay(delay, event);
+  }
+};
+
+const getFCP = (onReport, reportAllChanges) => {
+  let metric = createMetric('FCP');
+  let observer = null;
+  const handleEntry = (entry) => {
+    if (entry.name !== 'first-contentful-paint') return;
+    if (observer) observer.disconnect();
+    if (entry.startTime < getFirstHiddenTime()) {
+      metric.value = entry.startTime;
+      metric.entries.push(entry);
+      report(true);
+    }
+  };
+  const existingEntry = window.performance && performance.getEntriesByName && performance.getEntriesByName('first-contentful-paint')[0];
+  observer = existingEntry ? null : observe('paint', handleEntry);
+  let report;
+  if (existingEntry || observer) {
+    report = bindReporter(onReport, metric, reportAllChanges);
+    if (existingEntry) handleEntry(existingEntry);
+    onBFCacheRestore((event) => {
+      metric = createMetric('FCP');
+      report = bindReporter(onReport, metric, reportAllChanges);
+      doubleRaf(() => {
+        metric.value = performance.now() - event.timeStamp;
+        report(true);
+      });
+    });
+  }
+};
+
+const getCLS = (onReport, reportAllChanges) => {
+  if (!clsInitialized) {
+    getFCP((entry) => { lastFcpValue = entry.value; });
+    clsInitialized = true;
+  }
+  const onFinalReport = (metric) => {
+    if (lastFcpValue > -1) onReport(metric);
+  };
+  let metric = createMetric('CLS', 0);
+  let report = bindReporter(onFinalReport, metric, reportAllChanges);
+  let sessionValue = 0;
+  let sessionEntries = [];
+  const handleEntry = (entry) => {
+    if (entry.hadRecentInput) return;
+    const firstEntry = sessionEntries[0];
+    const lastEntry = sessionEntries[sessionEntries.length - 1];
+    if (sessionValue && entry.startTime - lastEntry.startTime < 1000 && entry.startTime - firstEntry.startTime < 5000) {
+      sessionValue += entry.value;
+      sessionEntries.push(entry);
+    } else {
+      sessionValue = entry.value;
+      sessionEntries = [entry];
+    }
+    if (sessionValue > metric.value) {
+      metric.value = sessionValue;
+      metric.entries = sessionEntries;
+      report();
+    }
+  };
+  const observer = observe('layout-shift', handleEntry);
+  if (!observer) return;
+  onHidden(() => {
+    observer.takeRecords().map(handleEntry);
+    report(true);
+  }, true);
+  onBFCacheRestore(() => {
+    sessionValue = 0;
+    lastFcpValue = -1;
+    metric = createMetric('CLS', 0);
+    report = bindReporter(onFinalReport, metric, reportAllChanges);
+  });
+};
+
+const getFID = (onReport, reportAllChanges) => {
+  let metric = createMetric('FID');
+  let report = bindReporter(onReport, metric, reportAllChanges);
+  const handleEntry = (entry) => {
+    if (entry.startTime < getFirstHiddenTime()) {
+      metric.value = entry.processingStart - entry.startTime;
+      metric.entries.push(entry);
+      report(true);
+    }
+  };
+  const observer = observe('first-input', handleEntry);
+  if (observer) {
+    onHidden(() => {
+      observer.takeRecords().map(handleEntry);
+      observer.disconnect();
+    }, true);
+    onBFCacheRestore(() => {
+      metric = createMetric('FID');
+      report = bindReporter(onReport, metric, reportAllChanges);
+      fidListeners.length = 0;
+      pendingFidDelay = -1;
+      pendingFidEvent = null;
+      toggleFirstInputPolyfillListeners(addEventListener);
+      fidListeners.push(handleEntry);
+      reportPendingFID();
+    });
+  }
+};
+
+const getLCP = (onReport, reportAllChanges) => {
+  let metric = createMetric('LCP');
+  let report;
+  const handleEntry = (entry) => {
+    const startTime = entry.startTime;
+    if (startTime < getFirstHiddenTime()) {
+      metric.value = startTime;
+      metric.entries.push(entry);
+      report();
+    }
+  };
+  const observer = observe('largest-contentful-paint', handleEntry);
+  if (!observer) return;
+  report = bindReporter(onReport, metric, reportAllChanges);
+  const finalize = () => {
+    if (reportedLcpIds[metric.id]) return;
+    observer.takeRecords().map(handleEntry);
+    observer.disconnect();
+    reportedLcpIds[metric.id] = true;
+    report(true);
+  };
+  ['keydown', 'click'].forEach((type) => {
+    addEventListener(type, finalize, { once: true, capture: true });
+  });
+  onHidden(finalize, true);
+  onBFCacheRestore((event) => {
+    metric = createMetric('LCP');
+    report = bindReporter(onReport, metric, reportAllChanges);
+    doubleRaf(() => {
+      metric.value = performance.now() - event.timeStamp;
+      reportedLcpIds[metric.id] = true;
+      report(true);
+    });
+  });
+};
+
+const getTTFB = (onReport) => {
+  const metric = createMetric('TTFB');
+  whenReady(() => {
+    try {
+      const navigationEntry = performance.getEntriesByType('navigation')[0] || (() => {
+        const timing = performance.timing;
+        const entry = { entryType: 'navigation', startTime: 0 };
+        for (const key in timing) {
+          if (key !== 'navigationStart' && key !== 'toJSON') {
+            entry[key] = Math.max(timing[key] - timing.navigationStart, 0);
+          }
+        }
+        return entry;
+      })();
+      metric.value = metric.delta = navigationEntry.responseStart;
+      if (metric.value < 0 || metric.value > performance.now()) return;
+      metric.entries = [navigationEntry];
+      onReport(metric);
+    } catch (e) {}
+  });
+};
+
+}}]);
