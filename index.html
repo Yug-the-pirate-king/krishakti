@@ -1,1 +1,42 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" type="image/png" href="/krishakti/image.png"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/krishakti/image.png"/><link rel="manifest" href="/krishakti/manifest.json"/><title>krishakti</title><script defer="defer" src="/krishakti/static/js/main.4731c587.js"></script><link href="/krishakti/static/css/main.73ae5a06.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="/krishakti/image.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Web site created using create-react-app" />
+    <link rel="apple-touch-icon" href="/krishakti/image.png" />
+    <link rel="manifest" href="/krishakti/manifest.json" />
+    <title>krishakti</title>
+    <script id="application-script" defer src="/krishakti/static/js/main.4731c587.js"></script>
+    <script>
+      function displayApplicationLoadError() {
+        const rootElement = document.getElementById('root');
+        if (!rootElement) {
+          return;
+        }
+        const errorNotice = document.createElement('p');
+        errorNotice.setAttribute('role', 'alert');
+        errorNotice.textContent = 'Unable to load the application. Please check your connection and refresh the page.';
+        rootElement.appendChild(errorNotice);
+      }
+
+      function attachApplicationScriptErrorHandler() {
+        const applicationScript = document.getElementById('application-script');
+        if (!applicationScript) {
+          displayApplicationLoadError();
+          return;
+        }
+        applicationScript.addEventListener('error', displayApplicationLoadError);
+      }
+
+      attachApplicationScriptErrorHandler();
+    </script>
+    <link href="/krishakti/static/css/main.73ae5a06.css" rel="stylesheet" />
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
