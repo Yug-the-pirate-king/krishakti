@@ -1,21 +1,26 @@
 {
+  "$schema": "https://json.schemastore.org/web-manifest.json",
+  "_comment": "Web App Manifest for Krishakti. Browser-unknown keys like $schema and _comment are ignored at runtime and are kept here for documentation and schema validation.",
   "short_name": "Krishakti",
   "name": "Krishakti",
   "icons": [
     {
+      "_comment": "Default 192x192 icon used for install prompts and home-screen shortcuts.",
       "src": "image.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
+      "_comment": "Branded 192x192 logo used for splash screens and high-density displays.",
       "src": "logo192.png",
-      "type": "image/png",
-      "sizes": "192x192"
+      "sizes": "192x192",
+      "type": "image/png"
     },
     {
+      "_comment": "Large 512x512 logo used by app stores and larger display contexts.",
       "src": "logo512.png",
-      "type": "image/png",
-      "sizes": "512x512"
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ],
   "start_url": ".",
