@@ -1,2 +1,350 @@
-"use strict";(self.webpackChunkkrishakti=self.webpackChunkkrishakti||[]).push([[453],{6453:(e,t,n)=>{n.r(t),n.d(t,{getCLS:()=>y,getFCP:()=>h,getFID:()=>F,getLCP:()=>P,getTTFB:()=>D});var i,r,a,o,u=function(e,t){return{name:e,value:void 0===t?-1:t,delta:0,entries:[],id:"v2-".concat(Date.now(),"-").concat(Math.floor(8999999999999*Math.random())+1e12)}},c=function(e,t){try{if(PerformanceObserver.supportedEntryTypes.includes(e)){if("first-input"===e&&!("PerformanceEventTiming"in self))return;var n=new PerformanceObserver(function(e){return e.getEntries().map(t)});return n.observe({type:e,buffered:!0}),n}}catch(e){}},s=function(e,t){var n=function n(i){"pagehide"!==i.type&&"hidden"!==document.visibilityState||(e(i),t&&(removeEventListener("visibilitychange",n,!0),removeEventListener("pagehide",n,!0)))};addEventListener("visibilitychange",n,!0),addEventListener("pagehide",n,!0)},f=function(e){addEventListener("pageshow",function(t){t.persisted&&e(t)},!0)},m=function(e,t,n){var i;return function(r){t.value>=0&&(r||n)&&(t.delta=t.value-(i||0),(t.delta||void 0===i)&&(i=t.value,e(t)))}},v=-1,p=function(){return"hidden"===document.visibilityState?0:1/0},d=function(){s(function(e){var t=e.timeStamp;v=t},!0)},l=function(){return v<0&&(v=p(),d(),f(function(){setTimeout(function(){v=p(),d()},0)})),{get firstHiddenTime(){return v}}},h=function(e,t){var n,i=l(),r=u("FCP"),a=function(e){"first-contentful-paint"===e.name&&(s&&s.disconnect(),e.startTime<i.firstHiddenTime&&(r.value=e.startTime,r.entries.push(e),n(!0)))},o=window.performance&&performance.getEntriesByName&&performance.getEntriesByName("first-contentful-paint")[0],s=o?null:c("paint",a);(o||s)&&(n=m(e,r,t),o&&a(o),f(function(i){r=u("FCP"),n=m(e,r,t),requestAnimationFrame(function(){requestAnimationFrame(function(){r.value=performance.now()-i.timeStamp,n(!0)})})}))},g=!1,T=-1,y=function(e,t){g||(h(function(e){T=e.value}),g=!0);var n,i=function(t){T>-1&&e(t)},r=u("CLS",0),a=0,o=[],v=function(e){if(!e.hadRecentInput){var t=o[0],i=o[o.length-1];a&&e.startTime-i.startTime<1e3&&e.startTime-t.startTime<5e3?(a+=e.value,o.push(e)):(a=e.value,o=[e]),a>r.value&&(r.value=a,r.entries=o,n())}},p=c("layout-shift",v);p&&(n=m(i,r,t),s(function(){p.takeRecords().map(v),n(!0)}),f(function(){a=0,T=-1,r=u("CLS",0),n=m(i,r,t)}))},E={passive:!0,capture:!0},w=new Date,L=function(e,t){i||(i=t,r=e,a=new Date,b(removeEventListener),S())},S=function(){if(r>=0&&r<a-w){var e={entryType:"first-input",name:i.type,target:i.target,cancelable:i.cancelable,startTime:i.timeStamp,processingStart:i.timeStamp+r};o.forEach(function(t){t(e)}),o=[]}},k=function(e){if(e.cancelable){var t=(e.timeStamp>1e12?new Date:performance.now())-e.timeStamp;"pointerdown"==e.type?function(e,t){var n=function(){L(e,t),r()},i=function(){r()},r=function(){removeEventListener("pointerup",n,E),removeEventListener("pointercancel",i,E)};addEventListener("pointerup",n,E),addEventListener("pointercancel",i,E)}(t,e):L(t,e)}},b=function(e){["mousedown","keydown","touchstart","pointerdown"].forEach(function(t){return e(t,k,E)})},F=function(e,t){var n,a=l(),v=u("FID"),p=function(e){e.startTime<a.firstHiddenTime&&(v.value=e.processingStart-e.startTime,v.entries.push(e),n(!0))},d=c("first-input",p);n=m(e,v,t),d&&s(function(){d.takeRecords().map(p),d.disconnect()},!0),d&&f(function(){var a;v=u("FID"),n=m(e,v,t),o=[],r=-1,i=null,b(addEventListener),a=p,o.push(a),S()})},C={},P=function(e,t){var n,i=l(),r=u("LCP"),a=function(e){var t=e.startTime;t<i.firstHiddenTime&&(r.value=t,r.entries.push(e),n())},o=c("largest-contentful-paint",a);if(o){n=m(e,r,t);var v=function(){C[r.id]||(o.takeRecords().map(a),o.disconnect(),C[r.id]=!0,n(!0))};["keydown","click"].forEach(function(e){addEventListener(e,v,{once:!0,capture:!0})}),s(v,!0),f(function(i){r=u("LCP"),n=m(e,r,t),requestAnimationFrame(function(){requestAnimationFrame(function(){r.value=performance.now()-i.timeStamp,C[r.id]=!0,n(!0)})})})}},D=function(e){var t,n=u("TTFB");t=function(){try{var t=performance.getEntriesByType("navigation")[0]||function(){var e=performance.timing,t={entryType:"navigation",startTime:0};for(var n in e)"navigationStart"!==n&&"toJSON"!==n&&(t[n]=Math.max(e[n]-e.navigationStart,0));return t}();if(n.value=n.delta=t.responseStart,n.value<0||n.value>performance.now())return;n.entries=[t],e(n)}catch(e){}},"complete"===document.readyState?setTimeout(t,0):addEventListener("load",function(){return setTimeout(t,0)})}}}]);
+"use strict";
+(self.webpackChunkkrishakti = self.webpackChunkkrishakti || []).push([[453], {
+  6453: (exports, require, module) => {
+    module.r(exports);
+    module.d(exports, {
+      getCLS: () => observeCLS,
+      getFCP: () => observeFCP,
+      getFID: () => observeFID,
+      getLCP: () => observeLCP,
+      getTTFB: () => observeTTFB
+    });
+
+    let pendingInputEvent;
+    let pendingInputDelay;
+    let inputProcessTime;
+    let firstHiddenTime = -1;
+    let hasInitialCLS = false;
+    let initialCLSValue = -1;
+
+    const firstInputCallbacks = [];
+    const reportedMetricIds = {};
+    const moduleLoadTime = new Date();
+    const eventListenerOptions = { passive: true, capture: true };
+    const inputEventTypes = ["mousedown", "keydown", "touchstart", "pointerdown"];
+    const onceCaptureOptions = { once: true, capture: true };
+
+    const createMetric = (name, value) => ({
+      name,
+      value: value === undefined ? -1 : value,
+      delta: 0,
+      entries: [],
+      id: `v2-${Date.now()}-${Math.floor(8999999999999 * Math.random()) + 1e12}`
+    });
+
+    const observePerformanceEntry = (entryType, callback) => {
+      try {
+        if (!PerformanceObserver.supportedEntryTypes.includes(entryType)) return;
+        if (entryType === "first-input" && !("PerformanceEventTiming" in self)) return;
+        const observer = new PerformanceObserver(list => list.getEntries().forEach(callback));
+        observer.observe({ type: entryType, buffered: true });
+        return observer;
+      } catch (e) {}
+    };
+
+    const onPageHidden = (callback, removeListeners) => {
+      const handler = event => {
+        if (event.type !== "pagehide" && document.visibilityState !== "hidden") return;
+        callback(event);
+        if (!removeListeners) return;
+        removeEventListener("visibilitychange", handler, true);
+        removeEventListener("pagehide", handler, true);
+      };
+      addEventListener("visibilitychange", handler, true);
+      addEventListener("pagehide", handler, true);
+    };
+
+    const onPageRestored = callback => {
+      addEventListener("pageshow", event => {
+        if (event.persisted) callback(event);
+      }, true);
+    };
+
+    const reportMetricDelta = (callback, metric, reportAllChanges) => {
+      let previousValue;
+      return force => {
+        if (metric.value < 0) return;
+        if (!force && !reportAllChanges) return;
+        metric.delta = metric.value - (previousValue || 0);
+        if (metric.delta || previousValue === undefined) {
+          previousValue = metric.value;
+          callback(metric);
+        }
+      };
+    };
+
+    const getFirstHiddenEstimate = () => document.visibilityState === "hidden" ? 0 : Infinity;
+
+    const initFirstHiddenTime = () => {
+      onPageHidden(event => {
+        firstHiddenTime = event.timeStamp;
+      }, true);
+    };
+
+    const getFirstHiddenTime = () => {
+      if (firstHiddenTime < 0) {
+        firstHiddenTime = getFirstHiddenEstimate();
+        initFirstHiddenTime();
+        onPageRestored(() => {
+          setTimeout(() => {
+            firstHiddenTime = getFirstHiddenEstimate();
+            initFirstHiddenTime();
+          }, 0);
+        });
+      }
+      return { get firstHiddenTime() { return firstHiddenTime; } };
+    };
+
+    const observeFCP = (callback, reportAllChanges) => {
+      const firstHidden = getFirstHiddenTime();
+      const metric = createMetric("FCP");
+      let report;
+
+      const handlePaintEntry = entry => {
+        if (entry.name !== "first-contentful-paint") return;
+        if (paintObserver) paintObserver.disconnect();
+        if (entry.startTime >= firstHidden.firstHiddenTime) return;
+        metric.value = entry.startTime;
+        metric.entries.push(entry);
+        report(true);
+      };
+
+      const existingEntry = window.performance && performance.getEntriesByName && performance.getEntriesByName("first-contentful-paint")[0];
+      const paintObserver = existingEntry ? null : observePerformanceEntry("paint", handlePaintEntry);
+
+      if (!existingEntry && !paintObserver) return;
+
+      report = reportMetricDelta(callback, metric, reportAllChanges);
+
+      if (existingEntry) {
+        handlePaintEntry(existingEntry);
+      }
+
+      onPageRestored(event => {
+        const restoredMetric = createMetric("FCP");
+        report = reportMetricDelta(callback, restoredMetric, reportAllChanges);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            restoredMetric.value = performance.now() - event.timeStamp;
+            report(true);
+          });
+        });
+      });
+    };
+
+    const observeCLS = (callback, reportAllChanges) => {
+      if (!hasInitialCLS) {
+        observeFCP(metric => {
+          initialCLSValue = metric.value;
+        });
+        hasInitialCLS = true;
+      }
+
+      let report;
+      const wrappedCallback = metric => {
+        if (initialCLSValue > -1) callback(metric);
+      };
+
+      const metric = createMetric("CLS", 0);
+      let sessionValue = 0;
+      let sessionEntries = [];
+
+      const handleLayoutShift = entry => {
+        if (entry.hadRecentInput) return;
+        const firstEntry = sessionEntries[0];
+        const lastEntry = sessionEntries[sessionEntries.length - 1];
+        if (sessionValue && entry.startTime - lastEntry.startTime < 1000 && entry.startTime - firstEntry.startTime < 5000) {
+          sessionValue += entry.value;
+          sessionEntries.push(entry);
+        } else {
+          sessionValue = entry.value;
+          sessionEntries = [entry];
+        }
+        if (sessionValue <= metric.value) return;
+        metric.value = sessionValue;
+        metric.entries = sessionEntries;
+        report();
+      };
+
+      const layoutShiftObserver = observePerformanceEntry("layout-shift", handleLayoutShift);
+
+      if (!layoutShiftObserver) return;
+
+      report = reportMetricDelta(wrappedCallback, metric, reportAllChanges);
+
+      onPageHidden(() => {
+        layoutShiftObserver.takeRecords().forEach(handleLayoutShift);
+        report(true);
+      });
+
+      onPageRestored(() => {
+        sessionValue = 0;
+        initialCLSValue = -1;
+        const restoredMetric = createMetric("CLS", 0);
+        report = reportMetricDelta(wrappedCallback, restoredMetric, reportAllChanges);
+      });
+    };
+
+    const recordFirstInputDelay = (delay, event) => {
+      if (pendingInputEvent) return;
+      pendingInputEvent = event;
+      pendingInputDelay = delay;
+      inputProcessTime = new Date();
+      toggleInputListeners(removeEventListener);
+      flushFirstInputEntries();
+    };
+
+    const flushFirstInputEntries = () => {
+      if (pendingInputDelay < 0 || pendingInputDelay >= inputProcessTime - moduleLoadTime) return;
+      const entry = {
+        entryType: "first-input",
+        name: pendingInputEvent.type,
+        target: pendingInputEvent.target,
+        cancelable: pendingInputEvent.cancelable,
+        startTime: pendingInputEvent.timeStamp,
+        processingStart: pendingInputEvent.timeStamp + pendingInputDelay
+      };
+      firstInputCallbacks.forEach(callback => callback(entry));
+      firstInputCallbacks.length = 0;
+    };
+
+    const handleInputEvent = event => {
+      if (!event.cancelable) return;
+      const delay = (event.timeStamp > 1e12 ? new Date() : performance.now()) - event.timeStamp;
+      if (event.type === "pointerdown") {
+        attachPointerListeners(delay, event);
+      } else {
+        recordFirstInputDelay(delay, event);
+      }
+    };
+
+    const attachPointerListeners = (delay, event) => {
+      const onPointerUp = () => {
+        recordFirstInputDelay(delay, event);
+        cleanup();
+      };
+      const onPointerCancel = () => {
+        cleanup();
+      };
+      const cleanup = () => {
+        removeEventListener("pointerup", onPointerUp, eventListenerOptions);
+        removeEventListener("pointercancel", onPointerCancel, eventListenerOptions);
+      };
+      addEventListener("pointerup", onPointerUp, eventListenerOptions);
+      addEventListener("pointercancel", onPointerCancel, eventListenerOptions);
+    };
+
+    const toggleInputListeners = register => {
+      inputEventTypes.forEach(type => register(type, handleInputEvent, eventListenerOptions));
+    };
+
+    const observeFID = (callback, reportAllChanges) => {
+      const firstHidden = getFirstHiddenTime();
+      let metric = createMetric("FID");
+      let report;
+
+      const handleFirstInputEntry = entry => {
+        if (entry.startTime >= firstHidden.firstHiddenTime) return;
+        metric.value = entry.processingStart - entry.startTime;
+        metric.entries.push(entry);
+        report(true);
+      };
+
+      const firstInputObserver = observePerformanceEntry("first-input", handleFirstInputEntry);
+
+      report = reportMetricDelta(callback, metric, reportAllChanges);
+
+      if (firstInputObserver) {
+        onPageHidden(() => {
+          firstInputObserver.takeRecords().forEach(handleFirstInputEntry);
+          firstInputObserver.disconnect();
+        }, true);
+
+        onPageRestored(() => {
+          metric = createMetric("FID");
+          report = reportMetricDelta(callback, metric, reportAllChanges);
+          firstInputCallbacks.length = 0;
+          pendingInputDelay = -1;
+          pendingInputEvent = null;
+          toggleInputListeners(addEventListener);
+          firstInputCallbacks.push(handleFirstInputEntry);
+          flushFirstInputEntries();
+        });
+      }
+    };
+
+    const observeLCP = (callback, reportAllChanges) => {
+      const firstHidden = getFirstHiddenTime();
+      const metric = createMetric("LCP");
+      let report;
+
+      const handleLargestContentfulPaint = entry => {
+        const startTime = entry.startTime;
+        if (startTime >= firstHidden.firstHiddenTime) return;
+        metric.value = startTime;
+        metric.entries.push(entry);
+        report();
+      };
+
+      const lcpObserver = observePerformanceEntry("largest-contentful-paint", handleLargestContentfulPaint);
+
+      if (!lcpObserver) return;
+
+      report = reportMetricDelta(callback, metric, reportAllChanges);
+
+      const finalizeLCP = () => {
+        if (reportedMetricIds[metric.id]) return;
+        lcpObserver.takeRecords().forEach(handleLargestContentfulPaint);
+        lcpObserver.disconnect();
+        reportedMetricIds[metric.id] = true;
+        report(true);
+      };
+
+      ["keydown", "click"].forEach(type => addEventListener(type, finalizeLCP, onceCaptureOptions));
+      onPageHidden(finalizeLCP, true);
+
+      onPageRestored(event => {
+        const restoredMetric = createMetric("LCP");
+        report = reportMetricDelta(callback, restoredMetric, reportAllChanges);
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            restoredMetric.value = performance.now() - event.timeStamp;
+            reportedMetricIds[restoredMetric.id] = true;
+            report(true);
+          });
+        });
+      });
+    };
+
+    const observeTTFB = callback => {
+      const metric = createMetric("TTFB");
+
+      const reportTTFB = () => {
+        try {
+          const navigationEntry = performance.getEntriesByType("navigation")[0] || (() => {
+            const timing = performance.timing;
+            const entry = { entryType: "navigation", startTime: 0 };
+            for (const key in timing) {
+              if (key !== "navigationStart" && key !== "toJSON") {
+                entry[key] = Math.max(timing[key] - timing.navigationStart, 0);
+              }
+            }
+            return entry;
+          })();
+
+          metric.value = metric.delta = navigationEntry.responseStart;
+          if (metric.value < 0 || metric.value > performance.now()) return;
+          metric.entries = [navigationEntry];
+          callback(metric);
+        } catch (e) {}
+      };
+
+      if (document.readyState === "complete") {
+        setTimeout(reportTTFB, 0);
+      } else {
+        addEventListener("load", () => setTimeout(reportTTFB, 0));
+      }
+    };
+  }
+}]);
 //# sourceMappingURL=453.1a0cebb9.chunk.js.map
